@@ -1,0 +1,6 @@
+{
+  "name": "Layar — Web PPT Studio",
+  "description": "Studio presentasi web modern untuk merancang, mengedit, menayangkan, dan mengekspor slide PPTX langsung dari browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
